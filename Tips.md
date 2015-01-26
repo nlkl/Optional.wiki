@@ -4,7 +4,7 @@ This page will contain tips and best practices for using Optional.
 
 ## Naming conventions
 
-## Methods
+### Methods
 
 When it comes to methods, I use either of the following two conventions: 
 
