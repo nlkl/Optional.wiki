@@ -3,8 +3,8 @@
 ### Version 0.2.0.0
 
 * Added methods to check if an optional contains some value (`Contains` and `Exists`)
-* Added Option<T, TException>, representing an Either-type
-  * Added several methods for easier interop between Option<T> and Option<T, TException>
+* Added `Option<T, TException>`, representing an Either-type
+  * Added several methods for easier interop between `Option<T>` and `Option<T, TException>`
 * Various minor improvement to the underlying code-base
 
 ### Version 0.1.7.0
