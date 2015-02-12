@@ -3,8 +3,7 @@
 ### Version 2.1.0
 
 * Switched to semantic versioning scheme
-  * And: I decided to rip away the leading zero, as it was basically used in a wrong way.
-* Added a `SomeWhen` extension method
+  * And: I decided to rip away the leading zero, as it was basically used incorrectly
 * Added lazily evaluated overloads for key functions, such as `ValueOr`
   * In this way, the alternative is only evaluated when in a None-state
 * Remembered XML comments in the nuget package :)
