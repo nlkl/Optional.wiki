@@ -6,6 +6,7 @@
   * And: I decided to rip away the leading zero, as it was basically used incorrectly
 * Added lazily evaluated overloads for key functions, such as `ValueOr`
   * In this way, the alternative is only evaluated when in a None-state
+* Added a `SomeWhen` function, to easily create and filter an optional at the same time
 * Remembered XML comments in the nuget package :)
 
 ### Version 0.2.0.0
