@@ -1,5 +1,13 @@
 # Changelog
 
+### Version 2.1.0
+
+* Switched to semantic versioning scheme
+* Added a `SomeWhen` extension method
+* Added lazily evaluated overloads for key functions, such as `ValueOr`
+  * In this way, the alternative is only evaluated when in a None-state
+* Remembered XML comments in the nuget package :)
+
 ### Version 0.2.0.0
 
 * Added methods to check if an optional contains some value (`Contains` and `Exists`)
