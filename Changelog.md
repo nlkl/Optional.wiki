@@ -1,5 +1,10 @@
 # Changelog
 
+### Version 2.2.0
+
+* `Option<T>` and `Option<T, TException>` now implements `IEquatable` for improved performance.
+* `==` and `!=` operators have been added for convenience.
+
 ### Version 2.1.0
 
 * Switched to semantic versioning scheme
