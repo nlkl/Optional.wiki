@@ -1,5 +1,12 @@
 # Changelog
 
+### Version 3.0.0
+
+* Added `NoneWhen()` method, as an opposite of `SomeWhen`.
+* Added possibility of using exception value in `Or` and `ValueOr` for `Option<T, TException>`.
+* Added `ToEnumerable()` method, for easily converting options to enumerables.
+* Added support for iterating over options in foreach loops.
+
 ### Version 2.2.0
 
 * `Option<T>` and `Option<T, TException>` now implements `IEquatable` for improved performance.
