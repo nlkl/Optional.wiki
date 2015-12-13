@@ -6,6 +6,7 @@
 * Added possibility of using exception value in `Or` and `ValueOr` for `Option<T, TException>`.
 * Added `ToEnumerable()` method, for easily converting options to enumerables.
 * Added support for iterating over options in foreach loops.
+* Added an `Else` method, for easy fallback to another option in case of none.
 
 ### Version 2.2.0
 
