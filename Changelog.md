@@ -1,6 +1,6 @@
 # Changelog
 
-### Version 3.0.0 (work in progress)
+### Version 3.0.0
 
 * Added `NoneWhen()` method, as an opposite of `SomeWhen`.
 * Added possibility of using exception value in `Or` and `ValueOr` for `Option<T, TException>`.
