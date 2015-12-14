@@ -2,6 +2,8 @@
 
 ### Version 3.0.0
 
+Note: Although this is a major version increment, there are no breaking changes.
+
 * Added `NoneWhen()` method, as an opposite of `SomeWhen`.
 * Added possibility of using exception value in `Or` and `ValueOr` for `Option<T, TException>`.
 * Added `ToEnumerable()` method, for easily converting options to enumerables.
