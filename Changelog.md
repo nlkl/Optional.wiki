@@ -3,7 +3,7 @@
 ### Version 3.1.0
 
 * Added `[Serializable]` attribute to options.
-* Added unit tests (e.g. official support) for default(Option<T>) etc. (for use in optional parameters etc.)
+* Added unit tests (e.g. official support) for `default(Option<T>)` etc. (for use in optional parameters etc.)
 
 ### Version 3.0.0
 
