@@ -1,6 +1,15 @@
 # Changelog
 
-### Version 3.1.0
+### Version 3.2.0
+
+* .NET Core (.NET Standard 1.0+) support
+* Library is now CLS compliant
+* Added `MatchSome()`, `MatchNone`, for executing side-effects on Some or None individually
+* Added `Flatten()` to flatten two nested optionals into one
+* Added `NotNull()` as an alias for `Filter(value => value != null)`
+* Minor code cleanup, including argument null checks for Funcs and Actions
+
+ ### Version 3.1.0
 
 * Added `[Serializable]` attribute to options.
 * Added unit tests (e.g. official support) for `default(Option<T>)` etc. (for use in optional parameters etc.)
