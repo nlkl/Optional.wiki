@@ -4,7 +4,7 @@
 
 * .NET Core (.NET Standard 1.0+) support
 * Library is now CLS compliant
-* Added `MatchSome()`, `MatchNone`, for executing side-effects on Some or None individually
+* Added `MatchSome()`, `MatchNone()`, for executing side-effects on Some or None individually
 * Added `Flatten()` to flatten two nested optionals into one
 * Added `NotNull()` as an alias for `Filter(value => value != null)`
 * Minor code cleanup, including argument null checks for Funcs and Actions
