@@ -9,7 +9,7 @@
 * Added `NotNull()` as an alias for `Filter(value => value != null)`
 * Minor code cleanup, including argument null checks for Funcs and Actions
 
- ### Version 3.1.0
+### Version 3.1.0
 
 * Added `[Serializable]` attribute to options.
 * Added unit tests (e.g. official support) for `default(Option<T>)` etc. (for use in optional parameters etc.)
