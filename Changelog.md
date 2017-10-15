@@ -1,5 +1,14 @@
 # Changelog
 
+### Version 4.0.0
+
+* Options now implement `IComparable<T>` and overload related comparison operators
+* Added `ValueOrDefault()` method in Unsafe namespace
+* Added `ToNullable()` method in Unsafe namespace 
+* Most of Optional.Collections has been merged into Optional itself
+* Added methods to flatten enumerables of options (`options.Values()` and `options.Exceptions()`)
+* Specific .NET Standard 2.0 target (wherein options are Serializable unlike .NET Standard 1.0)
+
 ### Version 3.2.0
 
 * .NET Core (.NET Standard 1.0+) support
