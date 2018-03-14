@@ -34,7 +34,7 @@ Whenever Optional is used for properties in an object, I would suggest to use re
 
 When retrieving optional values from a method, we will very often need to store the optional value in a variable, and later also store the actual contained value. This means that we need two separate names.
 
-In such cases, I would prefix the optional value with `optional`, as it is both explicit and reads almost like regular english.
+In such cases, I recommend suffixing the variable with `orNone`, as it is explicit and reads nicely.
 
 Examples:
 
@@ -43,8 +43,8 @@ Examples:
 public Option<Person> Wife { get; set; }
 
 // Local variables:
-var optionalDocument = ParseDocument("...");
-var document = optionalDocument.ValueOr(Document.Empty);
+var documentOrNone = ParseDocument("...");
+var document = documentOrNone.ValueOr(Document.Empty);
 ```
 
 ## Working with optional
