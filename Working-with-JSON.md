@@ -21,7 +21,7 @@ var json = JsonConvert.SerializeObject(user);
 // Resulting json: { "user" { "HasValue": true }, "email": { "HasValue": false } }
 ```
 
-Which is not terribly useful. However, using Newtonsoft.Json this can easily be remedied using a suitable JsonConverter, such as this:
+... which is not terribly useful. However, using Newtonsoft.Json this can easily be remedied using a suitable JsonConverter, such as this:
 
 ```csharp
 using Newtonsoft.Json;
