@@ -23,7 +23,7 @@ var json = JsonConvert.SerializeObject(user);
 
 Which is not terribly useful. However, using Newtonsoft.Json this can easily be remedied using a suitable JsonConverter, such as this:
 
-```
+```csharp
 using Newtonsoft.Json;
 using Optional;
 using System;
