@@ -97,7 +97,7 @@ namespace Optional.Json
             return GetType()
                 ?.GetMethod(name, BindingFlags.NonPublic | BindingFlags.Static)
                 ?.MakeGenericMethod(typeArguments)
-                ?? throw new InvalidOperationException($"Could not makle generic MethodInfo for method '{name}'.");
+                ?? throw new InvalidOperationException($"Could not make generic MethodInfo for method '{name}'.");
         }
 
         private static bool HasValue<T>(Option<T> option) => option.HasValue;
